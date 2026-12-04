@@ -61,7 +61,7 @@ trains without an anchor. All recipes sample and train without CFG (guidance sca
 Clone this repository and set the paths of your machine:
 
 ```bash
-git clone https://github.com/jaemoo-choi/RVM.git
+git clone https://github.com/FLAIR-lab-gatech/RVM.git
 cd RVM
 ```
 
@@ -170,7 +170,7 @@ gunzip -k dataset/vidprom_filtered_extended/train.txt.gz
 
 The SkyReels-I2V images are not in git: the training first frames (`dataset/vidprom_sf_i2v_544/ref_images_{train,test}`,
 16 GB) and the VBench-I2V evaluation frames (`dataset/vbench_i2v_a14b`) will be attached to the
-[GitHub releases](https://github.com/jaemoo-choi/RVM/releases) (coming soon). The training first frames can also be
+[GitHub releases](https://github.com/FLAIR-lab-gatech/RVM/releases) (coming soon). The training first frames can also be
 regenerated with FLUX.1-dev: `bash scripts/dataset/gen_vidprom_sf_i2v_544.sh`.
 
 ### 5. Start Training
